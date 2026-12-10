@@ -22,7 +22,7 @@ GEM
       rexml
     diff-lcs (1.6.2)
     domain_name (0.7.20261007)
-    faraday (2.15.0)
+    faraday (2.16.0)
       faraday-net_http (>= 2.0, < 3.6)
       json
       logger
@@ -37,7 +37,7 @@ GEM
     i18n (1.15.2)
       concurrent-ruby (~> 1.0)
     io-console (0.9.4)
-    json (3.1.0)
+    json (3.2.0)
     language_server-protocol (3.17.0.6)
     lint_roller (1.1.0)
     logger (1.7.0)
