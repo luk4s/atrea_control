@@ -2,9 +2,11 @@
 
 ## [4.0.1] - 2027-01-01
 ### Change
-- Update locked development dependencies, including SimpleCov 1.4.0 with security
+- Update locked development dependencies, including SimpleCov 1.3.3 with security
   fixes, Nokogiri 1.20.0, WebMock 3.42.0, RuboCop 1.93.0 and RuboCop RSpec 3.12.0.
   Runtime code and gemspec dependency ranges are unchanged.
+- Lock the generic `ruby` platform so Bundler can build gems from source on Ruby
+  versions without precompiled packages, such as Prism on Ruby 4.1.
 
 ## [4.0.0] - 2026-10-26
 ### Breaking changes

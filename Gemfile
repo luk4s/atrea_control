@@ -11,6 +11,7 @@ gem "rspec", "~> 3.13"
 gem "rubocop", "~> 1.88", require: false
 gem "rubocop-rspec", "~> 3.10", require: false
 group :test do
-  gem "simplecov", require: false
+  # 1.4+ requires Ruby >= 3.4, CI still tests 3.3
+  gem "simplecov", "~> 1.3.3", require: false
   gem "webmock", "~> 3.26"
 end
