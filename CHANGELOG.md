@@ -1,5 +1,11 @@
 ## [Unreleased]
 
+## [4.0.1] - 2027-01-01
+### Change
+- Update locked development dependencies, including SimpleCov 1.4.0 with security
+  fixes, Nokogiri 1.20.0, WebMock 3.42.0, RuboCop 1.93.0 and RuboCop RSpec 3.12.0.
+  Runtime code and gemspec dependency ranges are unchanged.
+
 ## [4.0.0] - 2026-10-26
 ### Breaking changes
 - Reject `nil` (formerly liable to become zero), booleans, negative/fractional
